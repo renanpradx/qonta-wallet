@@ -4,6 +4,14 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
 <meta name="color-scheme" content="light dark" />
+<meta name="theme-color" media="(prefers-color-scheme: light)" content="#f4f5fb" />
+<meta name="theme-color" media="(prefers-color-scheme: dark)" content="#070b1f" />
+<meta name="referrer" content="no-referrer" />
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data: blob:; connect-src https:; base-uri 'self'; form-action 'self'" />
+<meta property="og:type" content="website" />
+<meta property="og:title" content="Qonta — sua conta Web3 pronta para o futuro quântico" />
+<meta property="og:description" content="Conta Web3 não-custodial com criptografia híbrida pós-quântica. Ethereum, Base, Solana e Bitcoin em um só lugar." />
+<meta name="twitter:card" content="summary" />
 <link rel="icon" href="data:," />
 <title>Qonta — sua conta Web3 pronta para o futuro quântico</title>
 <meta name="description" content="Qonta: conta Web3 não-custodial com criptografia híbrida pós-quântica. Ethereum, Base, Solana e Bitcoin em um só lugar." />
@@ -232,6 +240,85 @@
   .mini-logo .qmark{width:26px;height:26px}
 
   .subtitle{color:var(--muted);line-height:1.55;margin:0 0 20px}
+
+  /* ===== acabamento profissional ===== */
+  :root{--shadow:0 1px 2px rgba(23,18,80,.05),0 12px 32px -12px rgba(23,18,80,.16);
+    --ring:0 0 0 4px rgba(91,61,240,.16);--glass:rgba(255,255,255,.78)}
+  @media (prefers-color-scheme: dark){
+    :root{--shadow:0 1px 2px rgba(0,0,0,.4),0 16px 40px -16px rgba(0,0,0,.65);
+      --ring:0 0 0 4px rgba(139,114,255,.22);--glass:rgba(13,18,45,.78)}
+  }
+  body{line-height:1.5;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+  body::before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;
+    background:
+      radial-gradient(720px 420px at 12% -6%,rgba(124,92,255,.16),transparent 62%),
+      radial-gradient(640px 400px at 92% 4%,rgba(23,201,141,.13),transparent 62%),
+      radial-gradient(900px 600px at 50% 115%,rgba(91,61,240,.10),transparent 65%)}
+  ::selection{background:var(--accent);color:#fff}
+  :focus-visible{outline:2px solid var(--accent);outline-offset:2px;border-radius:6px}
+  h1,h2,h3{letter-spacing:-.02em}
+  .wrap{padding-top:26px}
+  .card{border-radius:22px}
+  input,select{border-radius:13px;transition:border-color .15s,box-shadow .15s}
+  input:focus,select:focus{box-shadow:var(--ring)}
+  .btn{background:linear-gradient(135deg,var(--violet),var(--accent) 55%,#4a2fd6);
+    box-shadow:0 10px 24px -10px rgba(91,61,240,.55);letter-spacing:.01em;
+    transition:transform .15s,box-shadow .15s,opacity .15s}
+  .btn:hover:not(:disabled){transform:translateY(-1px);box-shadow:0 14px 28px -10px rgba(91,61,240,.6)}
+  .btn:active:not(:disabled){transform:translateY(0)}
+  .btn.ghost{background:var(--surface);box-shadow:none}
+  .btn.ghost:hover:not(:disabled){border-color:var(--accent);box-shadow:var(--shadow)}
+  .btn.danger{background:linear-gradient(135deg,#e0455f,var(--danger));box-shadow:0 10px 24px -10px rgba(194,39,63,.5)}
+  .brandbar{padding:10px 0 4px}
+  .logo .qmark{filter:drop-shadow(0 6px 14px rgba(91,61,240,.35))}
+  .mainnet-badge{border:1px solid currentColor}
+  .wordmark button{text-shadow:0 18px 36px rgba(91,61,240,.18)}
+  .name-meaning{box-shadow:var(--shadow)}
+  .net-chip{box-shadow:var(--shadow);transition:transform .15s,border-color .15s}
+  .net-chip:hover{transform:translateY(-2px);border-color:var(--accent)}
+  .ccard{box-shadow:0 32px 64px -20px rgba(23,18,80,.5),inset 0 1px 0 rgba(255,255,255,.25)}
+  .topbar{position:sticky;top:0;z-index:30;background:var(--glass);
+    backdrop-filter:blur(14px) saturate(1.4);-webkit-backdrop-filter:blur(14px) saturate(1.4);
+    margin:0 -16px;padding:14px 16px;border-bottom:1px solid var(--line)}
+  .avatar{background:linear-gradient(135deg,var(--violet),var(--mint));color:#fff;
+    box-shadow:0 8px 18px -8px rgba(91,61,240,.6)}
+  .tabs{background:var(--surface2);border:1px solid var(--line);border-radius:16px;padding:5px;gap:5px}
+  .tab{border:0;background:transparent;border-radius:11px;transition:background .15s,color .15s}
+  .tab.active{background:var(--surface);color:var(--ink);box-shadow:var(--shadow)}
+  @media (prefers-color-scheme: dark){.tab.active{background:var(--accent);color:var(--accent-ink)}}
+  .seg{background:var(--surface2);border:1px solid var(--line);border-radius:16px;padding:5px;gap:5px}
+  .seg button{border:0;background:transparent;border-radius:11px}
+  .seg button.active{background:var(--surface);box-shadow:var(--shadow)}
+  @media (prefers-color-scheme: dark){.seg button.active{background:var(--accent-soft)}}
+  .total-card{position:relative;overflow:hidden;border-radius:26px;
+    background:linear-gradient(130deg,#1b0f5e,#5b3df0 52%,#0a7d5c 135%);
+    box-shadow:0 28px 56px -20px rgba(42,26,122,.55)}
+  .total-card::after{content:"";position:absolute;width:380px;height:380px;border-radius:50%;
+    border:64px solid rgba(255,255,255,.08);right:-150px;top:-190px;pointer-events:none}
+  .total-card .val{font-variant-numeric:tabular-nums;letter-spacing:-.03em}
+  .asset{transition:transform .15s,border-color .15s}
+  .asset:hover{transform:translateY(-2px);border-color:var(--accent)}
+  .asset .bal{font-variant-numeric:tabular-nums;letter-spacing:-.02em}
+  .icon-btn{transition:border-color .15s,color .15s}
+  .icon-btn:hover{border-color:var(--accent);color:var(--accent)}
+  .alert{border:1px solid currentColor;border-color:color-mix(in srgb,currentColor 28%,transparent)}
+  .modal-bg{backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px)}
+  .modal{box-shadow:0 32px 80px -24px rgba(0,0,0,.55)}
+  .toast{border-radius:999px;box-shadow:0 18px 40px -12px rgba(0,0,0,.45)}
+  .road .card{transition:transform .15s,border-color .15s}
+  .road .card:hover{transform:translateY(-2px);border-color:var(--accent)}
+  .trust-strip{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin:26px 0 4px}
+  .trust-strip span{font-size:.74rem;font-weight:800;letter-spacing:.05em;color:var(--muted);
+    border:1px solid var(--line);background:var(--surface);border-radius:999px;padding:7px 13px}
+  .site-footer{margin-top:44px;padding:26px 4px 8px;border-top:1px solid var(--line);
+    color:var(--muted);font-size:.84rem;line-height:1.65}
+  .site-footer .f-top{display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap;align-items:flex-start}
+  .site-footer .f-brand{max-width:420px}
+  .site-footer .f-brand p{margin:8px 0 0}
+  .site-footer .f-cols{display:flex;gap:44px;flex-wrap:wrap}
+  .site-footer h4{margin:0 0 8px;font-size:.74rem;letter-spacing:.14em;text-transform:uppercase;color:var(--ink)}
+  .site-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:5px}
+  .site-footer .f-legal{margin-top:22px;padding-top:16px;border-top:1px solid var(--line);font-size:.78rem}
 </style>
 </head>
 <body>
@@ -679,6 +766,41 @@
       </div>
     </div>
   </section>
+
+  <div class="trust-strip" aria-label="Tecnologias de segurança">
+    <span>Não-custodial</span><span>ML-KEM-768 · FIPS 203</span><span>ML-DSA-65 · FIPS 204</span>
+    <span>X25519 + HKDF-SHA256</span><span>AES-256-GCM</span><span>PBKDF2 · 600 mil iterações</span>
+  </div>
+
+  <footer class="site-footer">
+    <div class="f-top">
+      <div class="f-brand">
+        <span class="mini-logo"><svg class="qmark" viewBox="0 0 48 48" aria-hidden="true"><circle cx="22" cy="22" r="15" fill="none" stroke="var(--accent)" stroke-width="7"/><circle cx="38" cy="10" r="5" fill="var(--mint)"/><path d="M29 29 L41 41" stroke="var(--mint)" stroke-width="7" stroke-linecap="round"/></svg>qonta</span>
+        <p>Sua conta Web3 com criptografia híbrida pós-quântica. As chaves nascem e ficam no seu
+        dispositivo — a Qonta nunca tem custódia dos seus fundos.</p>
+      </div>
+      <div class="f-cols">
+        <div>
+          <h4>Redes</h4>
+          <ul><li>Ethereum</li><li>Base</li><li>Solana</li><li>Bitcoin</li></ul>
+        </div>
+        <div>
+          <h4>Produto</h4>
+          <ul><li>Carteira não-custodial</li><li>Cartão bandeirado <span class="muted">(em integração)</span></li>
+          <li>Pix mesmo CPF <span class="muted">(em integração)</span></li></ul>
+        </div>
+        <div>
+          <h4>Segurança</h4>
+          <ul><li>Cofre híbrido X25519 + ML-KEM-768</li><li>Backup assinado ML-DSA-65</li>
+          <li>Sem servidor de chaves</li></ul>
+        </div>
+      </div>
+    </div>
+    <p class="f-legal">A Qonta opera em mainnet: transferências são irreversíveis e taxas de rede são cobradas
+    nas redes públicas. Criptoativos são voláteis e podem perder valor. Guarde sua frase-semente e o backup
+    cifrado em local seguro — sem eles, não há recuperação. Cartão e Pix dependem de parceiros regulados e
+    ainda não estão disponíveis.</p>
+  </footer>
 </div>
 
 <div class="modal-bg" id="modal-bg">
