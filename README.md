@@ -1,4 +1,4 @@
-# Qonta — sua conta à prova do futuro
+# Qripta — sua conta à prova do futuro
 
 **Q** de quântico + **conta**: carteira Web3 não-custodial protegida por
 criptografia híbrida pós-quântica.
